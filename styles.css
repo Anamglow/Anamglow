@@ -22,3 +22,12 @@ dialog{background:var(--card);color:var(--text);border:1px solid var(--border);b
 .order-summary .cart-line{grid-template-columns:58px 1fr auto}
 .order-summary .cart-line strong{font-size:.88rem}
 @media(max-width:600px){.product-actions{gap:5px}.product-actions .btn{font-size:.76rem;padding:7px 5px;min-height:34px}.checkout-layout{grid-template-columns:1fr;gap:12px}.checkout-layout .panel-card{padding:16px}.checkout-layout h2{font-size:1.35rem}.checkout-layout .order-summary{grid-row:1}.checkout-page>.section-head{margin-bottom:3px}}
+
+/* Standalone authorized workspaces — no shopping navigation. */
+.portal-body{min-height:100vh;display:flex;flex-direction:column}
+.portal-header{position:sticky;top:0}
+.portal-main{width:100%;flex:1;min-height:75vh;padding-top:30px}
+.portal-caption{font-size:.83rem;color:var(--muted)}
+.portal-footer{padding:16px;text-align:center;border-top:1px solid var(--border);color:var(--muted);font-size:.77rem;background:var(--surface)}
+.portal-body .auth-card{margin:6vh auto 30px}
+@media(max-width:600px){.portal-caption{display:none}.portal-main{padding:20px 13px 30px}.portal-body #toast{bottom:20px}.portal-body .auth-card{margin:18px auto}}
